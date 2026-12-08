@@ -1,0 +1,6 @@
+{
+  "name": "Sisco Media School",
+  "description": "Where Creativity Meets AI. Where Skills Become Careers. Professional Media Academy in Kerala (Calicut & Perinthalmanna).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
